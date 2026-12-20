@@ -5980,12 +5980,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "5ecedcb16da0b67b7c3c527ee89b98b2bf78e18d"
+                "reference": "eff7bbffd8dd73f42a5756fb72c3716a1cfa001c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/5ecedcb16da0b67b7c3c527ee89b98b2bf78e18d",
-                "reference": "5ecedcb16da0b67b7c3c527ee89b98b2bf78e18d",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/eff7bbffd8dd73f42a5756fb72c3716a1cfa001c",
+                "reference": "eff7bbffd8dd73f42a5756fb72c3716a1cfa001c",
                 "shasum": ""
             },
             "conflict": {
@@ -6691,6 +6691,7 @@
                 "pagarme/pagarme-php": "<3",
                 "pagekit/pagekit": "<=1.0.18",
                 "pagemachine/typo3-formlog": "<2.4.11|>=2.5,<2.6.3",
+                "paragonie/certainty": ">=1,<2.10|>=3,<3.3",
                 "paragonie/ecc": "<2.0.1",
                 "paragonie/halite": ">=5,<5.1.5",
                 "paragonie/random_compat": "<2",
@@ -7267,8 +7268,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-18T01:14:38+00:00",
-            "published-time": "2026-12-18T01:14:43+00:00"
+            "time": "2026-12-19T15:24:47+00:00",
+            "published-time": "2026-12-19T15:24:52+00:00"
         },
         {
             "name": "sanmai/di-container",
