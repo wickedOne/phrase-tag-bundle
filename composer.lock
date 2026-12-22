@@ -5980,12 +5980,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "eff7bbffd8dd73f42a5756fb72c3716a1cfa001c"
+                "reference": "10af114d0129392a1ff5a2202fc6bba5cb92f386"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/eff7bbffd8dd73f42a5756fb72c3716a1cfa001c",
-                "reference": "eff7bbffd8dd73f42a5756fb72c3716a1cfa001c",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/10af114d0129392a1ff5a2202fc6bba5cb92f386",
+                "reference": "10af114d0129392a1ff5a2202fc6bba5cb92f386",
                 "shasum": ""
             },
             "conflict": {
@@ -6220,8 +6220,10 @@
                 "drupal/commerce_alphabank_redirect": "<1.0.3",
                 "drupal/commerce_eurobank_redirect": "<2.1.1",
                 "drupal/config_split": "<1.10|>=2,<2.0.2",
-                "drupal/core": "<10.6.23|>=11,<11.3.23|>=11.4,<11.4.14|>=11.5.0.0-beta1,<11.5.0.0-RC1|>=12.0.0.0-alpha1,<12.0.0.0-RC1",
+                "drupal/core": "<11.3.23|>=11.4,<11.4.14|>=11.5.0.0-beta1,<11.5.0.0-RC1|>=12.0.0.0-alpha1,<12.0.0.0-RC1",
+                "drupal/core-datetime": "<10.5.12|>=10.6,<10.6.11|>=11,<11.2.14|>=11.3,<11.3.12",
                 "drupal/core-recommended": ">=7,<7.102|>=8,<10.2.11|>=10.3,<10.3.9|>=11,<11.0.8",
+                "drupal/core-utility": "<11.3.14|>=11.4,<11.4.4",
                 "drupal/currency": "<3.5",
                 "drupal/drupal": ">=5,<5.11|>=6,<6.38|>=7,<7.102|>=8,<10.2.11|>=10.3,<10.3.9|>=11,<11.0.8",
                 "drupal/email_tfa": "<2.0.6",
@@ -7056,7 +7058,7 @@
                 "twig/html-extra": ">=3.12,<3.31.1",
                 "twig/intl-extra": "<3.26",
                 "twig/markdown-extra": "<3.31.1",
-                "twig/twig": "<3.31.1",
+                "twig/twig": "<3.32.1",
                 "typicms/core": "<12.0.5|>=13,<13.0.9|>=14,<14.0.27|>=15,<15.0.29|>=16,<16.1.7",
                 "typo3/cms": "<9.5.29|>=10,<10.4.35|>=11,<11.5.23|>=12,<12.2",
                 "typo3/cms-backend": "<10.4.63|>=11,<11.5.57|>=12,<12.4.52|>=13,<13.4.42|>=14,<14.3.14",
@@ -7268,8 +7270,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-19T15:24:47+00:00",
-            "published-time": "2026-12-19T15:24:52+00:00"
+            "time": "2026-12-22T03:01:30+00:00",
+            "published-time": "2026-12-22T03:01:35+00:00"
         },
         {
             "name": "sanmai/di-container",
@@ -8729,16 +8731,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -8747,11 +8749,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -8769,7 +8770,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -8777,8 +8778,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00",
-            "published-time": "2024-10-20T05:09:39+00:00"
+            "time": "2026-12-21T06:49:43+00:00",
+            "published-time": "2026-12-21T06:50:45+00:00"
         },
         {
             "name": "symfony/options-resolver",
