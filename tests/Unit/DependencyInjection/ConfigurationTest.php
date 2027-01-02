@@ -29,7 +29,7 @@ class ConfigurationTest extends AbstractExtensionConfigurationTestCase
             'dsn' => 'phrase://PROJECT_ID:API_TOKEN@default?userAgent=myProject',
         ];
 
-        $formats = array_map(
+        $formats = \array_map(
             static function ($path) {
                 return __DIR__.'/../../Stub/'.$path;
             },
